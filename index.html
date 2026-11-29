@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubi & Cacao - Bayas Gourmet Cubiertas de Chocolate</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Rubi & Cacao</h1>
+                <p class="tagline">Bayas Gourmet Cubiertas de Chocolate</p>
+            </div>
+            <nav class="nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">El Arte de las Bayas Gourmet</h2>
+            <p class="hero-subtitle">Frambuesas y zarzamoras cubiertas con doble capa de chocolate, decoradas con acabados dorados y plateados para ocasiones especiales</p>
+            <a href="#productos" class="btn-primary">Descubre Nuestras Líneas</a>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestras Líneas Exclusivas</h2>
+            <p class="section-subtitle">Tres experiencias únicas para cada momento especial</p>
+            
+            <div class="productos-grid">
+                <!-- Doréva -->
+                <div class="producto-card">
+                    <div class="producto-image doreva-bg">
+                        <img src="images/doreva.svg" alt="Doréva">
+                        <div class="producto-badge">Edición Especial</div>
+                    </div>
+                    <div class="producto-content">
+                        <h3>Doréva</h3>
+                        <p class="producto-desc">La línea de lujo para momentos inolvidables. Bayas cubiertas con doble capa de chocolate y decoradas con brillo comestible dorado y plateado.</p>
+                        <div class="producto-features">
+                            <span>✨ Acabado dorado/plateado</span>
+                            <span>🎁 Perfecto para bodas</span>
+                            <span>💎 Edición limitada</span>
+                        </div>
+                        <div class="producto-sizes">
+                            <button class="size-btn" data-product="doreva" data-size="4">x4</button>
+                            <button class="size-btn" data-product="doreva" data-size="8">x8</button>
+                            <button class="size-btn active" data-product="doreva" data-size="12">x12</button>
+                        </div>
+                        <div class="producto-price">
+                            <span class="price">$89.000</span>
+                            <span class="price-unit">/ caja x12</span>
+                        </div>
+                        <button class="btn-secondary" onclick="pedirWhatsApp('Doréva', 12)">Pedir por WhatsApp</button>
+                    </div>
+                </div>
+
+                <!-- Rubiela -->
+                <div class="producto-card">
+                    <div class="producto-image rubiela-bg">
+                        <img src="images/rubiela.svg" alt="Rubiela">
+                        <div class="producto-badge">Línea Clásica</div>
+                    </div>
+                    <div class="producto-content">
+                        <h3>Rubiela</h3>
+                        <p class="producto-desc">La esencia pura de Rubi & Cacao. La combinación clásica de frambuesa y zarzamora con doble capa de chocolate blanco y negro.</p>
+                        <div class="producto-features">
+                            <span>🍫 Doble capa de chocolate</span>
+                            <span>🌟 Sabor clásico</span>
+                            <span>💝 Regalo perfecto</span>
+                        </div>
+                        <div class="producto-sizes">
+                            <button class="size-btn" data-product="rubiela" data-size="4">x4</button>
+                            <button class="size-btn active" data-product="rubiela" data-size="8">x8</button>
+                            <button class="size-btn" data-product="rubiela" data-size="12">x12</button>
+                        </div>
+                        <div class="producto-price">
+                            <span class="price">$59.000</span>
+                            <span class="price-unit">/ caja x8</span>
+                        </div>
+                        <button class="btn-secondary" onclick="pedirWhatsApp('Rubiela', 8)">Pedir por WhatsApp</button>
+                    </div>
+                </div>
+
+                <!-- Veloré -->
+                <div class="producto-card">
+                    <div class="producto-image velore-bg">
+                        <img src="images/velore.svg" alt="Veloré">
+                        <div class="producto-badge">Línea Gourmet</div>
+                    </div>
+                    <div class="producto-content">
+                        <h3>Veloré</h3>
+                        <p class="producto-desc">Experiencia sensorial premium. Chocolate con efecto aterciopelado y toques de sabores complejos como vainilla de Madagascar.</p>
+                        <div class="producto-features">
+                            <span>🎨 Efecto aterciopelado</span>
+                            <span>🌿 Sabores complejos</span>
+                            <span>👑 Experiencia premium</span>
+                        </div>
+                        <div class="producto-sizes">
+                            <button class="size-btn" data-product="velore" data-size="4">x4</button>
+                            <button class="size-btn" data-product="velore" data-size="8">x8</button>
+                            <button class="size-btn active" data-product="velore" data-size="12">x12</button>
+                        </div>
+                        <div class="producto-price">
+                            <span class="price">$75.000</span>
+                            <span class="price-unit">/ caja x12</span>
+                        </div>
+                        <button class="btn-secondary" onclick="pedirWhatsApp('Veloré', 12)">Pedir por WhatsApp</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2 class="section-title">Nuestra Historia</h2>
+            <div class="nosotros-content">
+                <p>En <strong>Rubi & Cacao</strong>, creemos que cada baya es una obra de arte. Seleccionamos cuidadosamente las mejores frambuesas y zarzamoras, y las cubrimos con una doble capa de chocolate blanco y negro de la más alta calidad.</p>
+                <p>Nuestras tres líneas — <strong>Doréva</strong>, <strong>Rubiela</strong> y <strong>Veloré</strong> — están diseñadas para transformar momentos ordinarios en experiencias extraordinarias.</p>
+                <p>Cada caja es preparada con amor y dedicación, porque creemos que los detalles importan.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <p class="section-subtitle">¿Tienes preguntas o quieres hacer un pedido especial?</p>
+            
+            <div class="contacto-grid">
+                <div class="contacto-info">
+                    <div class="contacto-item">
+                        <h3>📱 WhatsApp</h3>
+                        <p>+57 322 213 0526</p>
+                    </div>
+                    <div class="contacto-item">
+                        <h3>📧 Email</h3>
+                        <p>hola@rubiyacao.com</p>
+                    </div>
+                    <div class="contacto-item">
+                        <h3>🕐 Horario</h3>
+                        <p>Lunes a Sábado: 9:00 - 19:00</p>
+                    </div>
+                </div>
+
+                <form class="contacto-form" id="contactForm">
+                    <input type="text" placeholder="Tu nombre" required>
+                    <input type="email" placeholder="Tu email" required>
+                    <input type="tel" placeholder="Tu teléfono">
+                    <select required>
+                        <option value="">Selecciona un producto</option>
+                        <option value="doreva">Doréva</option>
+                        <option value="rubiela">Rubiela</option>
+                        <option value="velore">Veloré</option>
+                    </select>
+                    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Rubi & Cacao</h3>
+                    <p>Bayas gourmet cubiertas de chocolate para ocasiones especiales</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">TikTok</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rubi & Cacao. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón Flotante de WhatsApp con efecto de latido -->
+    <div class="whatsapp-float" onclick="abrirWhatsAppFlotante()">
+        <div class="whatsapp-pulse"></div>
+        <div class="whatsapp-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
