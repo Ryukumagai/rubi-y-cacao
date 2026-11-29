@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rubi & Cacao - Bayas Gourmet Cubiertas de Chocolate</title>
+    <title>Rubi & Cacao - Bayas Gourmet Cubiertas de Chocolate | Soluciones Corporativas</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header -->
@@ -15,7 +15,7 @@
         <div class="container">
             <div class="logo">
                 <h1>Rubi & Cacao</h1>
-                <p class="tagline">Bayas Gourmet Cubiertas de Chocolate</p>
+                <p class="tagline">Excelencia Gourmet en Cada Bocado</p>
             </div>
             <nav class="nav">
                 <a href="#inicio">Inicio</a>
@@ -26,12 +26,16 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero Section con imagen de fondo -->
     <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
         <div class="hero-content">
             <h2 class="hero-title">El Arte de las Bayas Gourmet</h2>
-            <p class="hero-subtitle">Frambuesas y zarzamoras cubiertas con doble capa de chocolate, decoradas con acabados dorados y plateados para ocasiones especiales</p>
-            <a href="#productos" class="btn-primary">Descubre Nuestras Líneas</a>
+            <p class="hero-subtitle">Frambuesas y zarzamoras selectas, bañadas en chocolate belga premium con acabados dorados y plateados. Soluciones de regalo corporativo y eventos de lujo.</p>
+            <div class="hero-buttons">
+                <a href="#productos" class="btn-primary">Explorar Catálogo</a>
+                <button class="btn-secondary-outline" onclick="abrirWhatsAppFlotante()">Solicitar Cotización</button>
+            </div>
         </div>
     </section>
 
@@ -39,22 +43,22 @@
     <section id="productos" class="productos">
         <div class="container">
             <h2 class="section-title">Nuestras Líneas Exclusivas</h2>
-            <p class="section-subtitle">Tres experiencias únicas para cada momento especial</p>
+            <p class="section-subtitle">Tres experiencias sensoriales diseñadas para elevar cada ocasión especial</p>
             
             <div class="productos-grid">
                 <!-- Doréva -->
                 <div class="producto-card">
                     <div class="producto-image doreva-bg">
-                        <img src="images/doreva.svg" alt="Doréva">
+                        <img src="images/doreva.jpg" alt="Doréva - Bayas gourmet con acabado dorado">
                         <div class="producto-badge">Edición Especial</div>
                     </div>
                     <div class="producto-content">
                         <h3>Doréva</h3>
-                        <p class="producto-desc">La línea de lujo para momentos inolvidables. Bayas cubiertas con doble capa de chocolate y decoradas con brillo comestible dorado y plateado.</p>
+                        <p class="producto-desc">Nuestra línea más exclusiva. Frambuesas y zarzamoras bañadas en chocolate belga, adornadas con destellos de oro y plata comestibles. Cada baya es una joya comestible diseñada para bodas, aniversarios y celebraciones corporativas de alto nivel.</p>
                         <div class="producto-features">
-                            <span>✨ Acabado dorado/plateado</span>
-                            <span>🎁 Perfecto para bodas</span>
-                            <span>💎 Edición limitada</span>
+                            <span>✨ Acabado en oro y plata comestible</span>
+                            <span>🎁 Ideal para eventos corporativos</span>
+                            <span>💎 Presentación en caja de lujo</span>
                         </div>
                         <div class="producto-sizes">
                             <button class="size-btn" data-product="doreva" data-size="4">x4</button>
@@ -65,23 +69,23 @@
                             <span class="price">$89.000</span>
                             <span class="price-unit">/ caja x12</span>
                         </div>
-                        <button class="btn-secondary" onclick="pedirWhatsApp('Doréva', 12)">Pedir por WhatsApp</button>
+                        <button class="btn-secondary" onclick="pedirWhatsApp('Doréva', 12)">Solicitar Pedido</button>
                     </div>
                 </div>
 
                 <!-- Rubiela -->
                 <div class="producto-card">
                     <div class="producto-image rubiela-bg">
-                        <img src="images/rubiela.svg" alt="Rubiela">
+                        <img src="images/rubiela.jpg" alt="Rubiela - Bayas clásicas con doble capa de chocolate">
                         <div class="producto-badge">Línea Clásica</div>
                     </div>
                     <div class="producto-content">
                         <h3>Rubiela</h3>
-                        <p class="producto-desc">La esencia pura de Rubi & Cacao. La combinación clásica de frambuesa y zarzamora con doble capa de chocolate blanco y negro.</p>
+                        <p class="producto-desc">La esencia pura de nuestra casa. Bayas frescas de temporada envueltas en una doble capa de chocolate blanco cremoso y chocolate negro intenso. Un equilibrio perfecto entre la acidez natural de la fruta y la suavidad del cacao, ideal para regalos empresariales elegantes.</p>
                         <div class="producto-features">
-                            <span>🍫 Doble capa de chocolate</span>
-                            <span>🌟 Sabor clásico</span>
-                            <span>💝 Regalo perfecto</span>
+                            <span>🍫 Doble capa de chocolate premium</span>
+                            <span>🌟 Sabor clásico y sofisticado</span>
+                            <span>💝 Empaque corporativo personalizable</span>
                         </div>
                         <div class="producto-sizes">
                             <button class="size-btn" data-product="rubiela" data-size="4">x4</button>
@@ -92,23 +96,23 @@
                             <span class="price">$59.000</span>
                             <span class="price-unit">/ caja x8</span>
                         </div>
-                        <button class="btn-secondary" onclick="pedirWhatsApp('Rubiela', 8)">Pedir por WhatsApp</button>
+                        <button class="btn-secondary" onclick="pedirWhatsApp('Rubiela', 8)">Solicitar Pedido</button>
                     </div>
                 </div>
 
                 <!-- Veloré -->
                 <div class="producto-card">
                     <div class="producto-image velore-bg">
-                        <img src="images/velore.svg" alt="Veloré">
+                        <img src="images/velore.jpg" alt="Veloré - Bayas gourmet con efecto aterciopelado">
                         <div class="producto-badge">Línea Gourmet</div>
                     </div>
                     <div class="producto-content">
                         <h3>Veloré</h3>
-                        <p class="producto-desc">Experiencia sensorial premium. Chocolate con efecto aterciopelado y toques de sabores complejos como vainilla de Madagascar.</p>
+                        <p class="producto-desc">Una experiencia sensorial única. Bayas selectas cubiertas con chocolate de efecto aterciopelado, infusionadas con notas de vainilla de Madagascar y un toque sutil de sal marina. Diseñada para paladares exigentes que buscan lo extraordinario en cada bocado.</p>
                         <div class="producto-features">
-                            <span>🎨 Efecto aterciopelado</span>
-                            <span>🌿 Sabores complejos</span>
-                            <span>👑 Experiencia premium</span>
+                            <span>🎨 Efecto aterciopelado premium</span>
+                            <span>🌿 Vainilla de Madagascar</span>
+                            <span>👑 Edición limitada para conocedores</span>
                         </div>
                         <div class="producto-sizes">
                             <button class="size-btn" data-product="velore" data-size="4">x4</button>
@@ -119,7 +123,7 @@
                             <span class="price">$75.000</span>
                             <span class="price-unit">/ caja x12</span>
                         </div>
-                        <button class="btn-secondary" onclick="pedirWhatsApp('Veloré', 12)">Pedir por WhatsApp</button>
+                        <button class="btn-secondary" onclick="pedirWhatsApp('Veloré', 12)">Solicitar Pedido</button>
                     </div>
                 </div>
             </div>
@@ -129,11 +133,11 @@
     <!-- Nosotros Section -->
     <section id="nosotros" class="nosotros">
         <div class="container">
-            <h2 class="section-title">Nuestra Historia</h2>
+            <h2 class="section-title">Nuestra Filosofía</h2>
             <div class="nosotros-content">
-                <p>En <strong>Rubi & Cacao</strong>, creemos que cada baya es una obra de arte. Seleccionamos cuidadosamente las mejores frambuesas y zarzamoras, y las cubrimos con una doble capa de chocolate blanco y negro de la más alta calidad.</p>
-                <p>Nuestras tres líneas — <strong>Doréva</strong>, <strong>Rubiela</strong> y <strong>Veloré</strong> — están diseñadas para transformar momentos ordinarios en experiencias extraordinarias.</p>
-                <p>Cada caja es preparada con amor y dedicación, porque creemos que los detalles importan.</p>
+                <p>En <strong>Rubi & Cacao</strong>, transformamos ingredientes excepcionales en experiencias memorables. Seleccionamos cuidadosamente las mejores frambuesas y zarzamoras de temporada, y las bañamos en chocolate belga de origen único.</p>
+                <p>Nuestras tres líneas — <strong>Doréva</strong>, <strong>Rubiela</strong> y <strong>Veloré</strong> — están diseñadas para empresas que buscan impresionar. Ya sea para eventos corporativos, regalos de fin de año, bodas o celebraciones especiales, ofrecemos soluciones de empaque personalizable con su marca.</p>
+                <p>Cada caja es elaborada artesanalmente con los más altos estándares de calidad, porque entendemos que los detalles hacen la diferencia en el mundo empresarial.</p>
             </div>
         </div>
     </section>
@@ -142,36 +146,41 @@
     <section id="contacto" class="contacto">
         <div class="container">
             <h2 class="section-title">Contáctanos</h2>
-            <p class="section-subtitle">¿Tienes preguntas o quieres hacer un pedido especial?</p>
+            <p class="section-subtitle">¿Interesado en pedidos corporativos o eventos especiales?</p>
             
             <div class="contacto-grid">
                 <div class="contacto-info">
                     <div class="contacto-item">
-                        <h3>📱 WhatsApp</h3>
+                        <h3>📱 WhatsApp Empresarial</h3>
                         <p>+57 322 213 0526</p>
                     </div>
                     <div class="contacto-item">
-                        <h3>📧 Email</h3>
-                        <p>hola@rubiyacao.com</p>
+                        <h3>📧 Email Corporativo</h3>
+                        <p>ventas@rubiyacao.com</p>
                     </div>
                     <div class="contacto-item">
-                        <h3>🕐 Horario</h3>
-                        <p>Lunes a Sábado: 9:00 - 19:00</p>
+                        <h3>🕐 Horario de Atención</h3>
+                        <p>Lunes a Sábado: 8:00 - 18:00</p>
+                    </div>
+                    <div class="contacto-item">
+                        <h3>📦 Pedidos Mínimos</h3>
+                        <p>Consultar para pedidos mayoristas</p>
                     </div>
                 </div>
 
                 <form class="contacto-form" id="contactForm">
-                    <input type="text" placeholder="Tu nombre" required>
-                    <input type="email" placeholder="Tu email" required>
-                    <input type="tel" placeholder="Tu teléfono">
+                    <input type="text" placeholder="Nombre de la empresa" required>
+                    <input type="email" placeholder="Email corporativo" required>
+                    <input type="tel" placeholder="Teléfono de contacto">
                     <select required>
-                        <option value="">Selecciona un producto</option>
-                        <option value="doreva">Doréva</option>
-                        <option value="rubiela">Rubiela</option>
-                        <option value="velore">Veloré</option>
+                        <option value="">Tipo de evento o pedido</option>
+                        <option value="corporativo">Evento Corporativo</option>
+                        <option value="boda">Boda / Celebración</option>
+                        <option value="regalo">Regalos Empresariales</option>
+                        <option value="otro">Otro</option>
                     </select>
-                    <textarea placeholder="Tu mensaje" rows="5" required></textarea>
-                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                    <textarea placeholder="Cuéntenos sobre su evento o necesidades" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Solicitud</button>
                 </form>
             </div>
         </div>
@@ -183,14 +192,14 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Rubi & Cacao</h3>
-                    <p>Bayas gourmet cubiertas de chocolate para ocasiones especiales</p>
+                    <p>Soluciones gourmet para empresas que buscan excelencia en cada detalle.</p>
                 </div>
                 <div class="footer-section">
                     <h4>Síguenos</h4>
                     <div class="social-links">
                         <a href="#">Instagram</a>
                         <a href="#">Facebook</a>
-                        <a href="#">TikTok</a>
+                        <a href="#">LinkedIn</a>
                     </div>
                 </div>
             </div>
